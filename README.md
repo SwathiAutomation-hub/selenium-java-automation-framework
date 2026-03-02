@@ -15,7 +15,7 @@ The framework is designed for maintainability and extensibility, supporting cros
 - Configurable environment setup via properties file
 - Maven-based build and dependency management
 - Version control integration using Git.
-- 
+  
 ## Tech Stack
 
 - Java
